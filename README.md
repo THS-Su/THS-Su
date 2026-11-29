@@ -33,8 +33,7 @@ View Project
 - 2023 [Supervised Machine Learning: Regression and Classification](https://coursera.org/share/52f2feab2618f995ac261ecf5da099fe)
 - 2023 [Facial Expression Recognition with PyTorch](https://coursera.org/share/55f125d71ef09ab24dd1f06d990c2e0d)
 
-<!-- Upload your certificate badge images into your repository -->
-<img src="images/airflow.png" width="150">
+<img src="images/deep-learning-specialization.png" width="150">
 
 <img src="images/aws-data-engineer.png" width="150">
 
