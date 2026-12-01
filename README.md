@@ -69,7 +69,7 @@ A resource-efficient Quantum Reinforcement Learning framework leveraging dynamic
 **Quantum Computing, Deep Learning & AI**
 
 <p align="left">   
-<a href="https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url" target="_blank">
+<a href="[https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url](https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url)" target="\_blank">  
     <img src="images/deep-learning-specialization.png" alt="Deep Learning Specialization" width="140">   </a>   
 <a href="[https://www.credly.com/badges/7a887c70-5293-4692-bda5-7c24958e0f3e/public_url](https://www.credly.com/badges/7a887c70-5293-4692-bda5-7c24958e0f3e/public_url)" target="\_blank">     
     <img src="images/qiskit-global-summer-school-2023-quantum-excellence.png" alt="Qiskit Global Summer School 2023" width="140">   </a>   
@@ -110,16 +110,6 @@ I'm continuously expanding my knowledge in the following areas:
 *Interested in the intersection of quantum computing, intelligent decision-making, and embodied intelligence.*
 
 <!--
-
-🏆 Certifications & Professional Achievements
-
-- 2024 [Deep Learning Specialization Certificate](https://coursera.org/share/31839608ee2f2ab016a9fe36493523f7)
-- 2024 [Convolutional Neural Networks](https://coursera.org/share/10111c0cdd96ee978c6fe2002bb18df5)
-- 2024 [Sequence Models](https://coursera.org/share/c0eae1f5325db14f2c84792366a8b0a0)
-- 2023 [Neural Networks and Deep Learning](https://coursera.org/share/ae770224dfd3d5e397d5f35d91958fc8)
-- 2023 [Supervised Machine Learning: Regression and Classification](https://coursera.org/share/52f2feab2618f995ac261ecf5da099fe)
-- 2023 [Facial Expression Recognition with PyTorch](https://coursera.org/share/55f125d71ef09ab24dd1f06d990c2e0d)
-
 <a href="https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url" target="_blank">
     <img src="images/deep-learning-specialization.png" alt="Deep Learning Specialization"  width="140">
 </a>
@@ -135,7 +125,6 @@ I'm continuously expanding my knowledge in the following areas:
 <a href="https://www.datacamp.com/statement-of-accomplishment/course/b74619d69fcccc5dc2ddc1369bdf8e70defcd81a?raw=1" target="_blank">
     <img src="images/designing-agentic-systems-with-langchain-badge.png" alt="agentic langchain" width="140">
 </a>
-
 <a href="https://www.datacamp.com/statement-of-accomplishment/course/31c8efd986d30d76319a679cf6f1eb646a67ee16?raw=1" target="_blank">
     <img src="images/Efficient-AI-Model-Training-with-PyTorch.png" alt="Efficient AI" width="140">
 </a>
