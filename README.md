@@ -30,7 +30,7 @@ A unified quantum framework for reinforcement learning, investigating how quantu
 
 **Key areas:** Quantum Markov Decision Processes (QMDPs), quantum state representations, quantum algorithms, and reinforcement learning.
 
-🔗 [View Project](YOUR_QRL_REPOSITORY_URL)
+🔗 [View Project](https://github.com/THS-Su/Quantum-framework-for-reinforcement-learning-Integrating-the-MDP-quantum-arithmetic-and-trajectory)
 
 **2. Resource-Efficient Quantum Reinforcement Learning**
 
@@ -43,7 +43,7 @@ A resource-efficient Quantum Reinforcement Learning framework leveraging dynamic
 - Grover-based amplitude amplification for trajectory optimization.
 - Reduced qubit requirements for multi-step interactions.
 
-🔗 [View Project](YOUR_RESOURCE_EFFICIENT_QRL_REPOSITORY_URL)
+🔗 [View Project](https://github.com/THS-Su/Resource-efficient-QRL)
 
 ---
 
