@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 
 - 🔭 I’m currently working on Quantum Reinforcement Learning, Quantum Computing, Reinforcement Learning and Embodied AI.
 - 🌱 I’m currently learning exploring the application of quantum reinforcement learning to embodied AI.
@@ -45,10 +44,7 @@ View Project
     <img src="images/deep-reinforcement-learning-in-python-badge.png" alt="Deep RL" width="140">
 </a>
 <a href="https://www.datacamp.com/statement-of-accomplishment/course/2d2a80b4ac03a787a616cde8543d83532e6f7987?raw=1" target="_blank">
-    <img src="images/Deep-Learning-for-Images-with-PyTorch.png"  alt="Deep learning images" width="140">
-</a>
-<a href="https://www.datacamp.com/statement-of-accomplishment/course/31c8efd986d30d76319a679cf6f1eb646a67ee16?raw=1" target="_blank">
-    <img src="images/Efficient-AI-Model-Training-with-PyTorch.png" alt="Efficient AI" width="140">
+    <img src="images/deep-learning-for-images-with-pytorch-badge.png"  alt="Deep learning images" width="140">
 </a>
 <a href="https://www.datacamp.com/statement-of-accomplishment/course/b74619d69fcccc5dc2ddc1369bdf8e70defcd81a?raw=1" target="_blank">
     <img src="images/designing-agentic-systems-with-langchain-badge.png" alt="agentic langchain" width="140">
@@ -65,5 +61,8 @@ Robot Learning
 Reinforcement Learning for Robotics
 NVIDIA Isaac Sim and Isaac Lab
 
-
+<!--
+<a href="https://www.datacamp.com/statement-of-accomplishment/course/31c8efd986d30d76319a679cf6f1eb646a67ee16?raw=1" target="_blank">
+    <img src="images/Efficient-AI-Model-Training-with-PyTorch.png" alt="Efficient AI" width="140">
+</a>
 -->
