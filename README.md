@@ -69,7 +69,7 @@ A resource-efficient Quantum Reinforcement Learning framework leveraging dynamic
 **Quantum Computing, Deep Learning & AI**
 
 <p align="left">   
-<a href="[https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url](https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url)" target="\_blank">     
+<a href="https://www.credly.com/badges/588ddede-0880-481a-81b2-c7346d7605b6/public_url" target="_blank">
     <img src="images/deep-learning-specialization.png" alt="Deep Learning Specialization" width="140">   </a>   
 <a href="[https://www.credly.com/badges/7a887c70-5293-4692-bda5-7c24958e0f3e/public_url](https://www.credly.com/badges/7a887c70-5293-4692-bda5-7c24958e0f3e/public_url)" target="\_blank">     
     <img src="images/qiskit-global-summer-school-2023-quantum-excellence.png" alt="Qiskit Global Summer School 2023" width="140">   </a>   
